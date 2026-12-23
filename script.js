@@ -91,7 +91,7 @@ function renderCalendar() {
 
 yup.addEventListener("click", (event) => {
   event.preventDefault();
-  let year = yearEl.innerHTML;
+  let year = yearEl.value;
   year++;
   yearEl.innerHTML = `${year}`;
   renderCalendar();
@@ -99,7 +99,7 @@ yup.addEventListener("click", (event) => {
 
 ydown.addEventListener("click", (event) => {
   event.preventDefault();
-  let year = yearEl.innerHTML;
+  let year = yearEl.value;
   year--;
   if (year < 2026)
     year = 2026;
@@ -109,22 +109,22 @@ ydown.addEventListener("click", (event) => {
 
 mup.addEventListener("click", (event) => {
   event.preventDefault();
-  let month = monthEl.innerHTML;
-  let year = yearEl.innerHTML;
+  let month = monthEl.value;
+  let year = yearEl.value;
   month++;
   if (month > 12) { 
     month = 1;
     year++;
   }
-  monthEl.innerHTML = `${month}`;
-  yearEl.innerHTML = `${year}`;
+  monthEl.value = `${month}`;
+  yearEl.value = `${year}`;
   renderCalendar();
 });
 
 mdown.addEventListener("click", (event) => {
   event.preventDefault();
-  let month = monthEl.innerHTML;
-  let year = yearEl.innerHTML;
+  let month = monthEl.value;
+  let year = yearEl.value;
   month--;
   if (month < 1) {
     month = 12;
@@ -134,8 +134,8 @@ mdown.addEventListener("click", (event) => {
       month = 1;
     }
   }
-  monthEl.innerHTML = `${month}`;
-  yearEl.innerHTML = `${year}`;
+  monthEl.value = `${month}`;
+  yearEl.value = `${year}`;
   renderCalendar();
 });
 
