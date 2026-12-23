@@ -42,8 +42,8 @@ function addCell(el, fg, bg, tc) {
 }
 
 function renderCalendar() {
-  const year = yearEl.innerHTML;
-  const month = monthEl.innerHTML;
+  const year = yearEl.value;
+  const month = monthEl.value;
   calendarContainer.innerHTML = ``;
   const head = document.createElement("div");
   head.classList.add("row");
