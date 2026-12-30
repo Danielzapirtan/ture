@@ -93,7 +93,7 @@ yup.addEventListener("click", (event) => {
   event.preventDefault();
   let year = yearEl.value;
   year++;
-  yearEl.value = `${year}`;
+  yearEl.value = year;
   renderCalendar();
 });
 
